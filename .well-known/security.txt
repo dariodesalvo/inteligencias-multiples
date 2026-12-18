@@ -1,0 +1,4 @@
+Contact: https://dariodesalvo.github.io/inteligencias-multiples/#soporte
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: es, en
+Canonical: https://dariodesalvo.github.io/inteligencias-multiples/.well-known/security.txt

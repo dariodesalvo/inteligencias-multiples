@@ -1,0 +1,13 @@
+/* Solo se carga si JavaScript está desactivado: muestra los ocho escenarios y el menú. */
+.explorer-tabs,
+.menu-toggle { display: none !important; }
+.explorer-layout { grid-template-columns: 1fr !important; }
+.explorer-card[hidden] { display: block; }
+.explorer-card { margin-bottom: 30px; }
+
+@media (max-width: 768px) {
+    .navbar { position: static; }
+    .nav-container { flex-direction: column; }
+    .nav-menu { position: static !important; visibility: visible !important; opacity: 1 !important; height: auto !important; }
+    .hero-section { padding-top: 40px; }
+}

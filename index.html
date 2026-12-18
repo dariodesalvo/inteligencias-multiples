@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inteligencias Múltiples: juego educativo para Android</title>
+    <meta name="description" content="Recorre ocho escenarios, responde 240 preguntas sobre las inteligencias múltiples y mira tus resultados en un gráfico. Juego para Android, sin anuncios.">
+    <meta name="theme-color" content="#070610">
+    <meta name="color-scheme" content="dark">
+    <link rel="canonical" href="https://dariodesalvo.github.io/inteligencias-multiples/">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_LA">
+    <meta property="og:site_name" content="Inteligencias Múltiples">
+    <meta property="og:url" content="https://dariodesalvo.github.io/inteligencias-multiples/">
+    <meta property="og:title" content="Inteligencias Múltiples: un juego para descubrir cómo piensas">
+    <meta property="og:description" content="Ocho escenarios, 240 preguntas y un gráfico con tus resultados. Para Android.">
+    <meta property="og:image" content="https://dariodesalvo.github.io/inteligencias-multiples/images/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Brújula dorada rodeada de símbolos de las ocho inteligencias">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <noscript><link rel="stylesheet" href="sin-js.css"></noscript>
+    <script src="script.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Inteligencias Múltiples",
+  "operatingSystem": "Android",
+  "applicationCategory": "EducationalApplication",
+  "inLanguage": [
+    "es",
+    "en",
+    "de"
+  ],
+  "url": "https://dariodesalvo.github.io/inteligencias-multiples/",
+  "image": "https://dariodesalvo.github.io/inteligencias-multiples/images/og.jpg",
+  "description": "Juego educativo para Android con ocho escenarios inspirados en la teoría de las inteligencias múltiples de Howard Gardner.",
+  "author": {
+    "@type": "Person",
+    "name": "Dario De Salvo"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="navbar" id="main-navbar">
+        <nav class="nav-container" aria-label="Principal">
+            <a href="#inicio" class="nav-logo">
+                <img src="images/icono.webp" alt="" width="36" height="36">
+                <span class="logo-text">Inteligencias Múltiples</span>
+            </a>
+            <button class="menu-toggle" id="mobile-menu-btn" type="button" aria-label="Menú" aria-expanded="false" aria-controls="nav-links">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-menu" id="nav-links">
+                <li><a href="#juego" class="nav-link">El juego</a></li>
+                <li><a href="#inteligencias" class="nav-link">Las 8 áreas</a></li>
+                <li><a href="#precios" class="nav-link">Precio</a></li>
+                <li><a href="#soporte" class="nav-link">Soporte</a></li>
+                <li class="nav-dropdown">
+                    <button class="nav-link dropdown-trigger" id="legal-btn" type="button" aria-expanded="false" aria-controls="legal-menu">Legal <span aria-hidden="true">▾</span></button>
+                    <ul class="dropdown-menu" id="legal-menu">
+                        <li><a href="terms.html">Términos y condiciones</a></li>
+                        <li><a href="privacy.html">Política de privacidad</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+        <section class="hero-section" id="inicio">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <p class="hero-badge">Juego educativo para Android</p>
+                    <h1 class="hero-title">
+                        Explora y desbloquea el
+                        <span class="highlight">poder de tu mente</span>
+                    </h1>
+                    <p class="hero-description">
+                        Recorre ocho escenarios inspirados en la teoría de las inteligencias múltiples de Howard Gardner. Responde, descubre el porqué de cada respuesta y mira tus resultados en un gráfico.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#inteligencias" class="btn btn-primary">Ver los escenarios</a>
+                        <p class="pronto">Próximamente en Google Play</p>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-glow"></div>
+                    <img src="images/hero.webp" srcset="images/hero-704.webp 704w, images/hero.webp 1376w" sizes="(max-width: 1024px) min(100vw - 40px, 550px), 520px"
+                        width="1376" height="768" fetchpriority="high" class="hero-image"
+                        alt="Brújula dorada rodeada de símbolos: una ola, un cerebro, engranajes, un libro, una flor y una persona en movimiento">
+                </div>
+            </div>
+        </section>
+
+        <section class="game-section" id="juego">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Cómo se juega</h2>
+                    <p class="section-subtitle">Partidas de cinco preguntas, de la más fácil a la más difícil. En español, inglés y alemán.</p>
+                </div>
+                <ol class="steps-grid">
+                    <li class="step-card">
+                        <span class="step-num" aria-hidden="true">1</span>
+                        <h3 class="step-title">Elige un escenario</h3>
+                        <p class="step-desc">Una playa, un barco, una cueva, un invernadero: cada lugar representa una inteligencia y tiene 30 preguntas.</p>
+                    </li>
+                    <li class="step-card">
+                        <span class="step-num" aria-hidden="true">2</span>
+                        <h3 class="step-title">Responde y entiende</h3>
+                        <p class="step-desc">Después de responder ves una explicación breve. Cuando completas un área, puedes repasar las preguntas que fallaste.</p>
+                    </li>
+                    <li class="step-card">
+                        <span class="step-num" aria-hidden="true">3</span>
+                        <h3 class="step-title">Mira tus resultados</h3>
+                        <p class="step-desc">Un gráfico de araña reúne lo que acertaste en el primer intento en cada área. Es un juego, no un test psicológico.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="explorer-section" id="inteligencias">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Los ocho escenarios</h2>
+                    <p class="section-subtitle">Los ocho son gratuitos.</p>
+                </div>
+                <div class="explorer-layout">
+                    <div class="explorer-tabs" role="tablist" aria-label="Escenarios" aria-orientation="vertical">
+                        <button class="tab-btn" id="tab-linguistica" type="button" role="tab" aria-selected="true" aria-controls="panel-linguistica" data-color="gold">
+                            <span aria-hidden="true">🏖️</span> Lingüística (Playa)
+                        </button>
+                        <button class="tab-btn" id="tab-logica" type="button" role="tab" aria-selected="false" aria-controls="panel-logica" tabindex="-1" data-color="navy">
+                            <span aria-hidden="true">🚢</span> Lógico-matemática (Barco)
+                        </button>
+                        <button class="tab-btn" id="tab-espacial" type="button" role="tab" aria-selected="false" aria-controls="panel-espacial" tabindex="-1" data-color="blue">
+                            <span aria-hidden="true">🌊</span> Espacial (Río)
+                        </button>
+                        <button class="tab-btn" id="tab-musical" type="button" role="tab" aria-selected="false" aria-controls="panel-musical" tabindex="-1" data-color="green">
+                            <span aria-hidden="true">🌲</span> Musical (Bosque)
+                        </button>
+                        <button class="tab-btn" id="tab-corporal" type="button" role="tab" aria-selected="false" aria-controls="panel-corporal" tabindex="-1" data-color="slate">
+                            <span aria-hidden="true">🏔️</span> Corporal (Montaña)
+                        </button>
+                        <button class="tab-btn" id="tab-intrapersonal" type="button" role="tab" aria-selected="false" aria-controls="panel-intrapersonal" tabindex="-1" data-color="purple">
+                            <span aria-hidden="true">🪨</span> Intrapersonal (Cueva)
+                        </button>
+                        <button class="tab-btn" id="tab-interpersonal" type="button" role="tab" aria-selected="false" aria-controls="panel-interpersonal" tabindex="-1" data-color="earth">
+                            <span aria-hidden="true">🥾</span> Interpersonal (Sendero)
+                        </button>
+                        <button class="tab-btn" id="tab-naturalista" type="button" role="tab" aria-selected="false" aria-controls="panel-naturalista" tabindex="-1" data-color="emerald">
+                            <span aria-hidden="true">🌿</span> Naturalista (Invernadero)
+                        </button>
+                    </div>
+                    <div class="explorer-panels">
+                        <div class="explorer-card" id="panel-linguistica" role="tabpanel" aria-labelledby="tab-linguistica" tabindex="0">
+                            <div class="card-image-container">
+                                <img src="images/escenarios/playa.webp" alt="" class="card-img" width="640" height="1147" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-area-title">Inteligencia lingüística</h3>
+                                <p class="card-scenario-tag"><span aria-hidden="true">🏖️</span> La playa</p>
+                                <p class="card-description">Descifra jeroglíficos, encuentra sinónimos, acentos y dobles sentidos, y ordena palabras hasta que la frase diga algo.</p>
+                                <p class="card-mechanics"><strong>Cómo se juega:</strong> Pergamino con mensajes escritos en la arena.</p>
+                            </div>
+                        </div>
+                        <div class="explorer-card" id="panel-logica" role="tabpanel" aria-labelledby="tab-logica" tabindex="0" hidden>
+                            <div class="card-image-container">
+                                <img src="images/escenarios/barco.webp" alt="" class="card-img" width="640" height="1147" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-area-title">Inteligencia lógico-matemática</h3>
+                                <p class="card-scenario-tag"><span aria-hidden="true">🚢</span> La cubierta del barco</p>
+                                <p class="card-description">Completa series, calcula rumbos y provisiones, y decide qué se puede concluir y qué no a partir de unas pistas.</p>
+                                <p class="card-mechanics"><strong>Cómo se juega:</strong> Plano de navegación con un problema por resolver.</p>
+                            </div>
+                        </div>
+                        <div class="explorer-card" id="panel-espacial" role="tabpanel" aria-labelledby="tab-espacial" tabindex="0" hidden>
+                            <div class="card-image-container">
+                                <img src="images/escenarios/rio.webp" alt="" class="card-img" width="640" height="1147" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-area-title">Inteligencia espacial y visual</h3>
+                                <p class="card-scenario-tag"><span aria-hidden="true">🌊</span> La orilla del río</p>
+                                <p class="card-description">Gira figuras en tu cabeza, interpreta mapas y reflejos, y adivina qué cuerpo se arma con unas piezas.</p>
+                                <p class="card-mechanics"><strong>Cómo se juega:</strong> Retos para imaginar formas antes de verlas.</p>
+                            </div>
+                        </div>
+                        <div class="explorer-card" id="panel-musical" role="tabpanel" aria-labelledby="tab-musical" tabindex="0" hidden>
+                            <div class="card-image-container">
+                                <img src="images/escenarios/bosque.webp" alt="" class="card-img" width="640" height="1147" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-area-title">Inteligencia musical</h3>
+                                <p class="card-scenario-tag"><span aria-hidden="true">🌲</span> El bosque</p>
+                                <p class="card-description">Reconoce ritmos, melodías, acordes y animales del bosque, y descubre por qué suenan así.</p>
+                                <p class="card-mechanics"><strong>Cómo se juega:</strong> Sonidos que puedes escuchar las veces que quieras.</p>
+                            </div>
+                        </div>
+                        <div class="explorer-card" id="panel-corporal" role="tabpanel" aria-labelledby="tab-corporal" tabindex="0" hidden>
+                            <div class="card-image-container">
+                                <img src="images/escenarios/montana.webp" alt="" class="card-img" width="640" height="1147" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-area-title">Inteligencia corporal y cinestésica</h3>
+                                <p class="card-scenario-tag"><span aria-hidden="true">🏔️</span> La montaña</p>
+                                <p class="card-description">Aprende cómo se equilibra, se mueve y se recupera tu cuerpo, y qué conviene hacer en un sendero difícil.</p>
+                                <p class="card-mechanics"><strong>Cómo se juega:</strong> Situaciones de una subida a la cima.</p>
+                            </div>
+                        </div>
+                        <div class="explorer-card" id="panel-intrapersonal" role="tabpanel" aria-labelledby="tab-intrapersonal" tabindex="0" hidden>
+                            <div class="card-image-container">
+                                <img src="images/escenarios/cueva.webp" alt="" class="card-img" width="640" height="1147" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-area-title">Inteligencia intrapersonal</h3>
+                                <p class="card-scenario-tag"><span aria-hidden="true">🪨</span> La cueva</p>
+                                <p class="card-description">Preguntas para pensar en ti: qué te da calma, cómo decides, qué haces con el miedo. Aquí no hay respuestas incorrectas.</p>
+                                <p class="card-mechanics"><strong>Cómo se juega:</strong> Una brújula que haces girar para descubrir cada pregunta.</p>
+                            </div>
+                        </div>
+                        <div class="explorer-card" id="panel-interpersonal" role="tabpanel" aria-labelledby="tab-interpersonal" tabindex="0" hidden>
+                            <div class="card-image-container">
+                                <img src="images/escenarios/camino.webp" alt="" class="card-img" width="640" height="1147" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-area-title">Inteligencia interpersonal</h3>
+                                <p class="card-scenario-tag"><span aria-hidden="true">🥾</span> El sendero</p>
+                                <p class="card-description">Elige qué decir cuando alguien está perdido, enojado o triste, y descubre por qué algunas respuestas ayudan más.</p>
+                                <p class="card-mechanics"><strong>Cómo se juega:</strong> Diálogos con otros viajeros en globos de cómic.</p>
+                            </div>
+                        </div>
+                        <div class="explorer-card" id="panel-naturalista" role="tabpanel" aria-labelledby="tab-naturalista" tabindex="0" hidden>
+                            <div class="card-image-container">
+                                <img src="images/escenarios/invernadero.webp" alt="" class="card-img" width="640" height="357" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-area-title">Inteligencia naturalista</h3>
+                                <p class="card-scenario-tag"><span aria-hidden="true">🌿</span> El invernadero</p>
+                                <p class="card-description">Descubre cómo se alimentan las plantas, quién poliniza las flores y qué mantiene vivo a un ecosistema.</p>
+                                <p class="card-mechanics"><strong>Cómo se juega:</strong> Plantas, animales y hongos para observar de cerca.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="freemium-section" id="precios">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Precio</h2>
+                    <p class="section-subtitle">El juego completo es gratis. No hay anuncios, compras dentro de la app ni suscripciones.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <h3 class="price-title">Gratis</h3>
+                        <p class="price-value">Los ocho escenarios</p>
+                        <p class="price-lead">240 preguntas, sin límite de tiempo.</p>
+                        <ul class="price-features">
+                            <li><span><strong>Lingüística</strong> (playa) y <strong>Lógico-matemática</strong> (barco)</span></li>
+                            <li><span><strong>Espacial</strong> (río) y <strong>Musical</strong> (bosque)</span></li>
+                            <li><span><strong>Corporal</strong> (montaña) e <strong>Intrapersonal</strong> (cueva)</span></li>
+                            <li><span><strong>Interpersonal</strong> (sendero) y <strong>Naturalista</strong> (invernadero)</span></li>
+                            <li>Explicaciones, repaso y gráfico de resultados</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="support-section" id="soporte">
+            <div class="section-container">
+                <div class="support-grid">
+                    <div>
+                        <h2 class="section-title">Soporte y datos</h2>
+                        <p class="support-text">
+                            El juego solo te pide un apodo. Tu apodo y tus respuestas se guardan en tu teléfono: no tenemos servidores ni cuentas de usuario.
+                        </p>
+                        <div class="info-box">
+                            <h3>¿Necesitas ayuda?</h3>
+                            <p>Escríbeme si encontraste un error o quieres sugerir una pregunta.</p>
+                        <a href="mailto:dariodesalvo@gmail.com" class="support-email">dariodesalvo@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="data-deletion-card" id="borrar-datos">
+                        <h3>Cómo borrar tus datos</h3>
+                        <p>Puedes hacerlo tú, sin pedirlo, de cualquiera de estas formas:</p>
+                        <ul class="steps-box">
+                            <li>En el juego, toca <strong>Cerrar sesión</strong> y confirma.</li>
+                            <li>En Android, ve a <strong>Ajustes → Aplicaciones → Inteligencias Múltiples → Almacenamiento</strong> y toca <strong>Borrar datos</strong>.</li>
+                            <li>Desinstala la aplicación.</li>
+                        </ul>
+                        <p class="data-note">
+                            El progreso borrado no se puede recuperar.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <p class="footer-logo">Inteligencias Múltiples</p>
+                <p>Juego educativo para Android, hecho por Dario De Salvo.</p>
+                <p>Las ilustraciones y buena parte de las preguntas se crearon con ayuda de inteligencia artificial.</p>
+            </div>
+            <nav class="footer-links" aria-label="Secciones">
+                <ul>
+                    <li><a href="#juego">El juego</a></li>
+                    <li><a href="#inteligencias">Escenarios</a></li>
+                    <li><a href="#precios">Precio</a></li>
+                </ul>
+            </nav>
+            <nav class="footer-links" aria-label="Legal y contacto">
+                <ul>
+                    <li><a href="terms.html">Términos y condiciones</a></li>
+                    <li><a href="privacy.html">Política de privacidad</a></li>
+                    <li><a href="#soporte">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="footer-bottom">© 2026 Dario De Salvo</p>
+    </footer>
+</body>
+</html>
